@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+## [0.2.0](https://github.com/gacela-project/gacela-yaml-config-reader/compare/0.1.0...0.2.0) - 2026-12-23
+
+### Changed
+
+- **BC** Requires `gacela-project/gacela: ^2.9` (was `^2.4`). The reader itself did not change. An application on Gacela 2.4 to 2.8 can stay on `0.1.0`
+
+### Development
+
+- CI also runs the tests on PHP 8.6
+
+## [0.1.0](https://github.com/gacela-project/gacela-yaml-config-reader/releases/tag/0.1.0) - 2026-08-17
+
 **Breaking for consumers.** This release moves the package onto Gacela 2.x and drops every PHP version below 8.3.
 
 Before it, the package was **unsatisfiable with Gacela 2.x**: its own constraint was `php: ^8.0, <8.3`, which excludes the 8.3 Gacela 2.x requires, while `gacela-project/gacela: *` claimed to accept every version of the framework ever published. Composer could only resolve the pair by picking a Gacela 1.x — silently, with nothing said. Both halves are fixed here.

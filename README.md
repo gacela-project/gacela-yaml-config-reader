@@ -14,8 +14,10 @@ composer require gacela-project/gacela-yaml-config-reader
 | `gacela-project/gacela` | `^2.9` |
 | `symfony/yaml` | `^6.4 \|\| ^7.0 \|\| ^8.0` |
 
+On Gacela 2.4 to 2.8, stay on version `0.1` of this package.
+
 Gacela 2.0 raised its own PHP floor to 8.3, so this package cannot be used on an
-older runtime. Earlier versions of this package declared `php: ^8.0, <8.3` and
+older runtime. Versions before `0.1.0` declared `php: ^8.0, <8.3` and
 `gacela-project/gacela: *`, a pair that could only ever resolve against Gacela
 1.x — if you are still there, keep using one of those. See [Gacela's upgrade
 guide](https://github.com/gacela-project/gacela/blob/main/UPGRADE.md) for what
